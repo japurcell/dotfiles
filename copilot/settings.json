@@ -17,5 +17,7 @@
     "showCustom": true
   },
   "experimental": true,
-  "memory": false
+  "memory": false,
+  "model": "gpt-6-luna",
+  "modelProviderId": "copilot"
 }

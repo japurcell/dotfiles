@@ -1,0 +1,12 @@
+{
+  "model": "Gemini 4 Neon (Medium)",
+  "notifications": true,
+  "statusLine": {
+    "type": "command",
+    "command": "~/.gemini/antigravity-cli/statusline.sh"
+  },
+  "trustedWorkspaces": [
+    "/Users/adam/dev/skills",
+    "/Users/adam/dev/software-factory"
+  ]
+}
